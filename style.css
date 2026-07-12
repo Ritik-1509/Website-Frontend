@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.poppins-font
+{
+     font-family: "Poppins", sans-serif;
+}
+
+.open-font
+{
+     font-family: "Open Sans", sans-serif;
+}
+
+.nav-tab-design
+{
+     font-family: "Open Sans", sans-serif !important;
+     color: #FFFFFF !important;
+     font-size: 15px !important;
+     font-weight: 500 !important;
+}
+
+.common-btn
+{
+    padding: 12px 26px;
+    background-color: #6878D6;
+    font-size: 14px;
+    color: #FFFFFF;
+    font-family: "Open Sans", sans-serif !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 6px;
+}
+
+.first-section
+
+{
+    background-image: url('./assets/images/agency-hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    /* height: 100vh; */
+}
+
+.first-section::before
+{
+    content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(36, 42, 86, 0.8);
+}
+
+
+.hero-section
+{
+    padding-block: 7.5rem;
+    position: relative;
+    z-index: 3;
+}
+
+.main-head
+{
+  font-size: 3rem;
+  font-family: "Poppins", sans-serif;
+  color: #FFFFFF;
+  font-weight: 600;
+  line-height: 1.4em;
+}
+
+
+.second-section
+{
+    background-color: #Eff2ff;
+    padding-block: 5rem;
+}
+
+.navy-color
+{
+    color: #242a56;
+     font-family: "Poppins", sans-serif;
+     font-weight: 600;
+}
+
+.card-design
+{
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 0.8rem;
+    animation: slideup 2s;
+    animation-timeline: view();
+}
+
+.icon-size
+{
+    font-size: 2rem;
+    color: #6878d6;
+    margin-bottom: 1rem;
+}
+
+
+.third-section
+{
+  padding-block: 5rem;
+}
+
+.port-card
+{
+ animation: slidehorizontal 3s ;
+ animation-timeline: view();
+}
+
+.fourth-section
+{
+    padding-block: 4rem;
+    background-color: #Eff2ff;
+}
+
+.fifth-section
+{
+    padding-block: 4rem;
+}
+
+.leaders
+{
+    animation: slidepop 3s ease-in;
+    animation-timeline: view();
+}
+
+.leader-images{
+        animation : curveborder 2s linear;
+        animation-timeline: view();
+}
+
+.sixth-section
+{
+    padding-block: 3rem;
+    background-color: #Eff2ff;
+}
+
+.footer-section
+{
+    background-color: #242a56;
+    color: white;
+    padding: 5rem 0rem 3rem 0rem;
+}
+
+ul>li{
+  list-style: none !important;
+}
+
+ul>li>a
+{
+ color: #FFFFFF;
+ text-decoration: none;
+}
+
+
+.about-section
+{
+    background-image: url('./assets/images/about-bg-img.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.about-section::before
+{
+    content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(36, 42, 86, 0.8);
+}
+
+.about-inner
+{
+    padding: 5rem 0rem 10rem 0rem;
+    position: relative;
+    z-index: 3;
+}
+
+.about-card
+{
+    background-color: #Eff2ff;
+    padding-block: 9rem;
+}
+
+.poss-class
+{
+    position: absolute;
+  bottom: 20%;
+}
+
+.thick-line
+{
+    height: 8px;
+    width: 50px;
+    background-color: #6878D6;
+    margin-bottom: 1rem;
+}
+
+.list-child
+{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+
+.heading-title
+{
+        font-size: 100px;
+    font-weight: bold;
+    color: rgba(36, 42, 86, 0.06274509803921569);
+    margin-bottom: 0;
+}
+
+.gradient-color
+{
+    background: linear-gradient(#FFFFFF, #Eff2ff);
+}
+
+.contact-enquiry
+{
+    padding-block: 4rem;
+    background-color: #Eff2ff;
+}
+
+@keyframes slideup
+{
+    0%{
+        opacity: 0;
+        transform: translateY(-100px);
+        scale: 0.5;
+    }
+    40%
+    {
+        opacity: 1;
+        transform: translateY(0);
+        scale: 1;
+    }
+    60%{
+         opacity: 1;
+        transform: translateY(0);
+        scale: 1;
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(-100px);
+        scale: 0.5;
+    }
+}
+
+@keyframes slidehorizontal
+{
+    0%
+    {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    50%
+    {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    60%
+    {
+        opacity: 1;
+        transform: translateX(0); 
+    }
+    100%
+    {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+}
+
+@keyframes slidepop
+{
+    0% {
+        opacity: 0;
+        transform: translateX(-200px);
+        scale: 0.5;
+    }
+    30%{
+        opacity: 1;
+        transform: translateX(0);
+        scale: 0.5;
+    }
+    50%
+    {
+        scale: 1;
+    }
+}
+
+@keyframes curveborder
+{
+    30%{
+        border-radius: 0;
+        box-shadow: 2px #6878d6;
+    }
+    50%
+    {
+        border-radius: 30px;
+        box-shadow: 6px #6878d6 ;
+    }
+}
+
+
+
+
+
